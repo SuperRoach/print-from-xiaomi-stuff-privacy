@@ -4,28 +4,36 @@ title: Privacy Policy
 
 # Privacy Policy
 
-**Print from Xiaomi Stuff**
+**Pocket Photo Prints** by Brett James
 
-Last updated: 25 September 2026
+Last updated 27 December 2026
 
-This privacy policy describes how Print from Xiaomi Stuff ("the app") handles information. The app is a tool for printing photos on a Bluetooth printer that you own. It does not log your activity, and it does not collect personal information.
+Pocket Photo Prints is an independent Android app for printing photos over Bluetooth. You can use it without an account. The app has no ads or analytics. It does not send your photos, print history or printer keys to the developer.
 
-## Information we collect
+## Photos and printing
 
-We do not collect, store, or transmit personal information. The app has no account, no analytics, and no logging of how you use it.
+You can select photos with the system picker, share them from another app or grant camera permission to take a photo. The app uses these images to show previews, apply your edits and prepare prints. When you print, it sends the prepared photo directly to the printer you select over Bluetooth.
 
-Photos you take or choose, and print jobs you start, stay on your device. They are used only to show a preview and send a print to your printer. We do not receive copies of those photos or print jobs.
+## What the app stores on your phone
 
-## Bluetooth
+The app keeps temporary copies of photos in its cache. It saves references to queued photos and their print status so you can return to the **print queue**.
 
-The app connects to your own Bluetooth printer only after you authorize that connection. Communication is directly between your device and that printer. We do not operate a server in that connection, and we do not receive the data sent to the printer.
+With Bluetooth permission, the app checks paired devices for supported printers. It saves each supported printer's name, model, Bluetooth address and the date it was last seen, even before you print. For **printer statistics**, it records print and copy counts, failed jobs, print dates and whether photos came from the camera, the photo picker or another app.
 
-## Third parties
+If you save a **printer key**, the app encrypts it on your phone and uses it to connect to that printer. When you open printer details, the app can read the battery level, firmware version and status over Bluetooth. For some models, it writes diagnostic Bluetooth messages to Android's system log.
 
-The app does not use third-party APIs, advertising, or analytics services.
+## Data retention and deletion
 
-The app may contain links to external websites. If you open one of those links, that website is outside this app and has its own privacy practices. We are not responsible for those sites.
+Android can clear cached photos to free up space. Removing an entry from the queue can leave a cached copy behind. Queue records, printer statistics and saved keys persist between sessions until they are removed or you clear the app's storage.
 
-## Contact us
+To delete all local app data, open **Android Settings → Apps → Pocket Photo Prints → Storage → Clear storage**. Menu names vary by phone. This removes the queue, cached photos, printer statistics and saved keys. You may lose photos taken in the app that you haven't saved elsewhere. Originals in your gallery are unaffected.
 
-If you have any questions or concerns about this Privacy Policy, feel free to contact us at: [bcrossappdev@gmail.com](mailto:bcrossappdev@gmail.com)
+Depending on your settings, Android may back up or transfer app records and encrypted preferences. Android manages backups and system logs separately from the app's storage.
+
+## This website
+
+GitHub Pages hosts this policy. When you visit this page, GitHub logs your IP address for security. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+## Contact
+
+For privacy questions, email Brett James at [bcrossappdev@gmail.com](mailto:bcrossappdev@gmail.com).
